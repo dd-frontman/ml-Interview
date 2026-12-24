@@ -47,9 +47,9 @@ export const contentIndex: ContentIndexItem[] = [
 	{
 		route: "/math/lineynaya-algebra-dlya-ml",
 		title: "Линейная алгебра для ML",
-		description: "Ключевые темы линейной алгебры, которые чаще всего нужны в задачах machine learning и на собеседованиях.",
+		description: "Введение в линейную алгебру: геометрический смысл вычислений, пример с вектором, самостоятельная практика и темы для ML.",
 		tags: ["ml", "math", "linear-algebra"],
-		updatedAt: "2026-02-27",
+		updatedAt: "2026-12-24",
 		hasManualRelated: false,
 		search: true,
 		source: "docs/math/lineynaya-algebra-dlya-ml.md",
