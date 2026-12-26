@@ -21,8 +21,10 @@ export const sidebar: SidebarItemWithCollapsible[] = [
 		collapsible: true,
 		collapsed: true,
 		items: [
-			{ text: "Вероятность и статистика", link: "/math/veroyatnost-i-statistika-dlya-ml" },
-			{ text: "Линейная алгебра", link: "/math/lineynaya-algebra-dlya-ml" }
+			{ text: "Линейная алгебра", link: "/math/lineynaya-algebra-dlya-ml" },
+			{ text: "Что такое векторы", link: "/math/vektory" },
+			{ text: "Комбинации и базис", link: "/math/lineynye-kombinatsii-span-bazis" },
+			{ text: "Вероятность и статистика", link: "/math/veroyatnost-i-statistika-dlya-ml" }
 		],
 	},
 	{

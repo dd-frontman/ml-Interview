@@ -27,6 +27,8 @@ const SECTION_TITLES = {
 const TITLE_OVERRIDES = {
 	"/math/veroyatnost-i-statistika-dlya-ml": "Вероятность и статистика",
 	"/math/lineynaya-algebra-dlya-ml": "Линейная алгебра",
+	"/math/vektory": "Что такое векторы",
+	"/math/lineynye-kombinatsii-span-bazis": "Комбинации и базис",
 	"/mlops/deploy-i-monitoring": "Deploy и мониторинг",
 	"/mlops/feature-engineering-i-validatsiya": "Признаки и валидация",
 	"/python": "Обзор",
@@ -350,6 +352,9 @@ const GROUP_ORDER_OVERRIDES = {
 };
 
 const ITEM_ORDER_OVERRIDES = {
+	"/math/lineynaya-algebra-dlya-ml": -20,
+	"/math/vektory": -10,
+	"/math/lineynye-kombinatsii-span-bazis": -5,
 	"/python/roadmap-python-dlya-ml-inzhenera": -1000,
 	"/python/roadmap-algoritmy-i-struktury-dannykh-na-python": -990,
 	"/python/voprosy-s-sobesedovaniy": -1000,

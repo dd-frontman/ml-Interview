@@ -282,6 +282,14 @@
 	}
 }
 
+.vp-doc img[src*="/images/math/vector-"] {
+	filter: saturate(0.55) brightness(0.94);
+}
+
+.dark .vp-doc img[src*="/images/math/vector-"] {
+	filter: saturate(0.45) brightness(0.78);
+}
+
 @media (max-width: 480px) {
 	.home-cta-button {
 		width: 100%;
